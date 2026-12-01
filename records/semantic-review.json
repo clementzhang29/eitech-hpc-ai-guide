@@ -1,0 +1,56 @@
+{
+  "scope": "Sanitized operational claims only; no credentials or user files sent",
+  "policy": "Advisory, not authorization. Low confidence (<0.8) or non-supported needs reasoning review.",
+  "state": {
+    "evidence": {
+      "scheduler": "Slurm allocates CPU/GPU and runs batch jobs. No live query in this publication task.",
+      "pytorch": "2026-11-26 CPU and GPU smoke tests completed 0:0. Existing environment may change later.",
+      "mpi": "Historical container launcher used isolated mode and shared-memory communication only."
+    },
+    "claims": {
+      "freshness": "Historical partitions, accounts and tested environments must be rechecked before use.",
+      "completion": "Slurm COMPLETED does not itself establish scientific validity.",
+      "parallel": "Increasing node count alone does not enable the historical isolated MPI container to run across nodes."
+    }
+  },
+  "status": "COMPLETED",
+  "review": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "freshness": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.96,
+        "probabilities": {
+          "supported": 0.97,
+          "contradicted": 0.0,
+          "unknown": 0.03
+        }
+      },
+      "completion": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.96,
+        "probabilities": {
+          "supported": 0.97,
+          "contradicted": 0.0,
+          "unknown": 0.03
+        }
+      },
+      "parallel": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.92,
+        "probabilities": {
+          "supported": 0.95,
+          "contradicted": 0.0,
+          "unknown": 0.05
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 704,
+      "output_tokens": 119
+    }
+  }
+}

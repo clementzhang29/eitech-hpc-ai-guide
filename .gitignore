@@ -1,0 +1,12 @@
+.env
+*.pem
+*.key
+id_*
+*token*
+*secret*
+*.out
+*.err
+__pycache__/
+.DS_Store
+raw-data/
+model-weights/
