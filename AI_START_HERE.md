@@ -2,6 +2,8 @@
 
 当用户要求“连接学校超算、查资源、提交任务、安装环境、查看作业或传输结果”时，先读取本文件，再读取 `skills/eitech-hpc-slurm/SKILL.md` 的相关章节。
 
+首次使用请看 `docs/clients.md` 和 `docs/prompts.md`，知识入口为 `KNOWLEDGE_BASE.md`。先列出实际读到的文件和执行权限；“加载技能”不是永久训练模型，没有 SSH/网络/账号时不能声称已操作服务器。下载入口及校验在 `docs/download-and-install.md`。
+
 ## 固定执行原则
 
 1. 先确认当前时间、SSH 主机、用户名、工作目录和授权的 account/partition/QOS。

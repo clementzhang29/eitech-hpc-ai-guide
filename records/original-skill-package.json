@@ -1,0 +1,10 @@
+{
+  "received_date": "2026-12-02",
+  "original_filename": "东方理工超算平台操作技能_eitech-hpc-slurm.zip",
+  "stored_as": "downloads/eitech-hpc-slurm-original-20261121.zip",
+  "sha256": "c8ac0c9ea4237ad6a85b20c6dc6ec883d364cac84e73d52415ff6a22fa0248a8",
+  "bytes": 8420,
+  "files": ["eitech-hpc-slurm/SKILL.md", "eitech-hpc-slurm/assets/single-process.sbatch", "eitech-hpc-slurm/scripts/inspect_cluster.sh"],
+  "verified": "All three members match previously inspected original skill files; stored ZIP preserves user attachment bytes",
+  "privacy": "Contains historical username, project IDs and storage paths; keep repository private. No passwords or private keys included."
+}

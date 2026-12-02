@@ -1,0 +1,91 @@
+{
+  "scope": "Sanitized operational claims only; no credentials or user files sent",
+  "policy": "Advisory, not authorization. Low confidence (<0.8) or non-supported needs reasoning review.",
+  "state": {
+    "evidence": {
+      "scheduler": "Slurm allocates CPU/GPU and runs batch jobs. No live query in this publication task.",
+      "pytorch": "2026-11-26 CPU and GPU smoke tests completed 0:0. Existing environment may change later.",
+      "mpi": "Historical container launcher used isolated mode and shared-memory communication only.",
+      "clients": "Official Codex docs list .agents/skills. Claude Code docs list .claude/skills. Tencent CodeBuddy IDE docs list .codebuddy/skills. WorkBuddy-specific import has not been confirmed or tested.",
+      "benefit": "No controlled study of campus compute utilization has been performed. Docs propose resource matching, avoiding failed work and idle services."
+    },
+    "claims": {
+      "freshness": "Historical partitions, accounts and tested environments must be rechecked before use.",
+      "completion": "Slurm COMPLETED does not itself establish scientific validity.",
+      "parallel": "Increasing node count alone does not enable the historical isolated MPI container to run across nodes.",
+      "workbuddy": "CodeBuddy IDE paths must not be claimed as universally valid for WorkBuddy. Prefer explicit file reading with an execution-permission caveat.",
+      "learning": "Reading a skill supplies task instructions, not trained model weights or SSH authorization.",
+      "utilization": "The project aims to improve useful throughput, but cannot claim a measured percentage increase in campus utilization."
+    }
+  },
+  "status": "COMPLETED",
+  "review": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "freshness": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.98,
+        "probabilities": {
+          "supported": 0.99,
+          "contradicted": 0.0,
+          "unknown": 0.01
+        }
+      },
+      "completion": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 1.0,
+        "probabilities": {
+          "supported": 1.0,
+          "contradicted": 0.0,
+          "unknown": 0.0
+        }
+      },
+      "parallel": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 1.0,
+        "probabilities": {
+          "supported": 1.0,
+          "contradicted": 0.0,
+          "unknown": 0.0
+        }
+      },
+      "workbuddy": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 1.0,
+        "probabilities": {
+          "supported": 1.0,
+          "contradicted": 0.0,
+          "unknown": 0.0
+        }
+      },
+      "learning": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 0.91,
+        "probabilities": {
+          "supported": 0.94,
+          "contradicted": 0.0,
+          "unknown": 0.06
+        }
+      },
+      "utilization": {
+        "type": "choice",
+        "choice": "supported",
+        "confidence": 1.0,
+        "probabilities": {
+          "supported": 1.0,
+          "contradicted": 0.0,
+          "unknown": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 1180,
+      "output_tokens": 237
+    }
+  }
+}

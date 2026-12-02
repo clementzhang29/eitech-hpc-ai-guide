@@ -9,6 +9,8 @@ description: 操作东方理工超算平台 hpc.eitech.edu.cn：SSH登录、查�
 
 归档于 2026-12-01。以下运行随包脚本的相对路径以本技能目录为工作目录。GitHub 项目级补充说明在仓库根目录 `references/`，尤其是 `scheduling.md` 的 2026-11-26 GPU 历史配置；独立安装本技能时不依赖这些补充文档。历史状态不等于实时授权。
 
+2026-12-02 增强发布包额外提供随包 `references/knowledge-base/`：连接看 `connection.md`，资源调度看 `scheduling.md`，安装环境看 `environment.md`，传输看 `file-transfer.md`，排错看 `troubleshooting.md`。`clients.md`、`prompts.md` 和 `glossary.md` 分别说明 AI 客户端、示例指令与术语；PyTorch 在 `references/pytorch/`。仅在文件存在且与任务相关时读取；仓库技能源中这些资料仍统一存放在项目根目录，构建时才加入增强包。知识读取不改变模型权重，不授予连接或计算权限。
+
 ## 1. 连接与权限
 
 | 项目 | 值 |

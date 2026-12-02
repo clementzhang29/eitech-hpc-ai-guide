@@ -1,0 +1,451 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-02",
+  "original_preserved_byte_for_byte": true,
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "4a10b1bfbb3be9432ed11b524d72d84a7c6f1828c585cb73dc616be5490afe3f"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "847591b2b8ab4ea49bd1ff9160c1f8752aeb9272c2378fba2d57c7991c30012b"
+    },
+    {
+      "path": "AI_START_HERE.md",
+      "sha256": "b3fb14dc5fd449f491c4b0f6794a290f17992b1f1ab3cc65aacdc2acfde7277b"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "edd091b18998b7e68a3d0233cf4cc8bc163ebb17984b248ea6417ec67d9e9145"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "1c0ab178cfd7e68ced1aa14d936000c611567984e83b4cd1a0cd12b9816c794c"
+    },
+    {
+      "path": "KNOWLEDGE_BASE.md",
+      "sha256": "7a83cfac582c2f5eabfed0b423cc7403be78ed92a81a3243c0ebf4513483ee50"
+    },
+    {
+      "path": "README.md",
+      "sha256": "6273b8c40f951836b51a3f694e2246cf29470da5beda5ea6949ffc2609cad02c"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "45ee0cce6cdf1842f48fc5a5dc6a591f365e4b51512d6815589f918d63097d29"
+    },
+    {
+      "path": "docs/clients.md",
+      "sha256": "2c67086b2fa605bac6a399b62aa10e7a0448ecfe0ae982d1614d5f0c38cb94ad"
+    },
+    {
+      "path": "docs/download-and-install.md",
+      "sha256": "1cfa35d3d96924cc0b396317ccf7152e2b622795d26678689a08ff6553fa4f9f"
+    },
+    {
+      "path": "docs/glossary.md",
+      "sha256": "9dd2dd6b1806bfa660fbcc37c6e5bd39720dbd47e1190e73f311a02479e68745"
+    },
+    {
+      "path": "docs/prompts.md",
+      "sha256": "2ece577a37ee234805aaf1bf98843e843bb2ba8fc31623244572abd9f90906e0"
+    },
+    {
+      "path": "docs/sources.md",
+      "sha256": "ff7f6397ec2f41313546807eeeb62baea3aab691d83ae6d2979a67364741fad7"
+    },
+    {
+      "path": "docs/value-and-adoption.md",
+      "sha256": "a292c059d8fd6f50136d9f3aed96021dd2534ae94959d66e9d98ed49126296e1"
+    },
+    {
+      "path": "pytorch/README.md",
+      "sha256": "bfda9a22c346ed7aa4a639fe6ff007e9d09bd6115f06f2badceb07dd8eb72f49"
+    },
+    {
+      "path": "pytorch/slurm_gpu.sh",
+      "sha256": "b324c6077f4e69c1b1044edb8377cb616d52d1c160afdbfced79fb444c8d74ca"
+    },
+    {
+      "path": "pytorch/smoke_test.py",
+      "sha256": "9173c87d1ca87f5ed3bc9da93677fb663a2dafc312b80239b1fbb776284ca53b"
+    },
+    {
+      "path": "pytorch/使用说明.md",
+      "sha256": "feb1e4dd1a16007b5acb6d78da6cbb85d9bc4e0a5a345342914469dd5c1a3746"
+    },
+    {
+      "path": "records/original-skill-package.json",
+      "sha256": "b7666c0a1002071400ffefaaad045d2febad9ec90b7c9db7f1197dcabcc60f87"
+    },
+    {
+      "path": "records/release-check.md",
+      "sha256": "df0504a07e8593ce0df4e63dedc2cfcffdef47ca5434326af8ac804f4638d1ec"
+    },
+    {
+      "path": "records/release-v1.1.0.md",
+      "sha256": "75f06af91b1bbe7df8d9a83a77ddd5fc58b33f03488ddf6d98ef510a84235a4c"
+    },
+    {
+      "path": "records/semantic-review-20261202.json",
+      "sha256": "21c93158d0d8b157f9553a69652789c22961705d759bc377692de7ca8a69c7dc"
+    },
+    {
+      "path": "records/semantic-review.json",
+      "sha256": "a4108a7c0cff9d20cbab185ae7bbdcea93985fa8e32dc8ffeaaff3df9e3724c7"
+    },
+    {
+      "path": "references/connection.md",
+      "sha256": "7669f771da22c2998b6cb84d416722b436422c8f841eb4754cc9b40ee8800ec0"
+    },
+    {
+      "path": "references/environment.md",
+      "sha256": "fcde8687aa4839ec4d35fd08ffd65ce010e8961f8f892e57893a6af16a7c8f83"
+    },
+    {
+      "path": "references/file-transfer.md",
+      "sha256": "ee09963ba81657f78e7cd2da2bb0354a8d103e83a4d95dc26ce9eba17f0a205e"
+    },
+    {
+      "path": "references/scheduling.md",
+      "sha256": "7888cddc2e0c3f821cc701ca28a66bc70f88870d7fa00eb7405ffb13938901f5"
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "sha256": "82cf870d91fe898ab9066285abb63c6dcdfbb2b18afb3e5e5812ad92025d9654"
+    },
+    {
+      "path": "scripts/build_packages.py",
+      "sha256": "8e5991be24d7000315965b39dd0fb3022c603f008112041e9e64671bb1c3b996"
+    },
+    {
+      "path": "scripts/check_repository.py",
+      "sha256": "635cf4231b089fa8a7684cfe92ec5141099011477e2246f8e5e2051b4dd944cc"
+    },
+    {
+      "path": "scripts/inspect_cluster.sh",
+      "sha256": "92f3c25ed7a7a088f5f70a5dacde23da5aaea25852bfd9c130653d84c75e4c61"
+    },
+    {
+      "path": "scripts/review_claims.py",
+      "sha256": "b9ecc337e9d24c2cb0671c653db253e62ec39ac583f48b36aa500c1f6125d4dd"
+    },
+    {
+      "path": "skills/eitech-hpc-slurm/SKILL.md",
+      "sha256": "09b514653d69017a70b38ce6f02e52852315172a748a561a282dc42ba4454940"
+    },
+    {
+      "path": "skills/eitech-hpc-slurm/assets/single-process.sbatch",
+      "sha256": "ff8df31035f99e284b5d5551e81ed3ffe9a03c4c5aa10e51668125f512b86c56"
+    },
+    {
+      "path": "skills/eitech-hpc-slurm/scripts/inspect_cluster.sh",
+      "sha256": "92f3c25ed7a7a088f5f70a5dacde23da5aaea25852bfd9c130653d84c75e4c61"
+    },
+    {
+      "path": "templates/single-process.sbatch",
+      "sha256": "ff8df31035f99e284b5d5551e81ed3ffe9a03c4c5aa10e51668125f512b86c56"
+    }
+  ],
+  "packages": {
+    "eitech-hpc-slurm-original-20261121.zip": {
+      "sha256": "c8ac0c9ea4237ad6a85b20c6dc6ec883d364cac84e73d52415ff6a22fa0248a8",
+      "bytes": 8420,
+      "files": [
+        {
+          "path": "eitech-hpc-slurm/SKILL.md",
+          "bytes": 13078,
+          "sha256": "1d715b91fb1420d20e352fc119548d7755dde6515f9306ba2294cd3f0e035c07"
+        },
+        {
+          "path": "eitech-hpc-slurm/assets/single-process.sbatch",
+          "bytes": 585,
+          "sha256": "ff8df31035f99e284b5d5551e81ed3ffe9a03c4c5aa10e51668125f512b86c56"
+        },
+        {
+          "path": "eitech-hpc-slurm/scripts/inspect_cluster.sh",
+          "bytes": 931,
+          "sha256": "92f3c25ed7a7a088f5f70a5dacde23da5aaea25852bfd9c130653d84c75e4c61"
+        }
+      ]
+    },
+    "eitech-hpc-skill-v1.1.0.zip": {
+      "sha256": "f2b8921d9b85aba484b925af2bd2b50a117713fd757265a8e122879b8e64c28b",
+      "bytes": 28096,
+      "files": [
+        {
+          "path": "eitech-hpc-slurm/SKILL.md",
+          "bytes": 13977,
+          "sha256": "09b514653d69017a70b38ce6f02e52852315172a748a561a282dc42ba4454940"
+        },
+        {
+          "path": "eitech-hpc-slurm/assets/single-process.sbatch",
+          "bytes": 585,
+          "sha256": "ff8df31035f99e284b5d5551e81ed3ffe9a03c4c5aa10e51668125f512b86c56"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/clients.md",
+          "bytes": 3689,
+          "sha256": "2c67086b2fa605bac6a399b62aa10e7a0448ecfe0ae982d1614d5f0c38cb94ad"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/connection.md",
+          "bytes": 2430,
+          "sha256": "7669f771da22c2998b6cb84d416722b436422c8f841eb4754cc9b40ee8800ec0"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/environment.md",
+          "bytes": 1400,
+          "sha256": "fcde8687aa4839ec4d35fd08ffd65ce010e8961f8f892e57893a6af16a7c8f83"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/file-transfer.md",
+          "bytes": 786,
+          "sha256": "ee09963ba81657f78e7cd2da2bb0354a8d103e83a4d95dc26ce9eba17f0a205e"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/glossary.md",
+          "bytes": 1089,
+          "sha256": "9dd2dd6b1806bfa660fbcc37c6e5bd39720dbd47e1190e73f311a02479e68745"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/prompts.md",
+          "bytes": 2393,
+          "sha256": "2ece577a37ee234805aaf1bf98843e843bb2ba8fc31623244572abd9f90906e0"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/scheduling.md",
+          "bytes": 3352,
+          "sha256": "7888cddc2e0c3f821cc701ca28a66bc70f88870d7fa00eb7405ffb13938901f5"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/sources.md",
+          "bytes": 1045,
+          "sha256": "ff7f6397ec2f41313546807eeeb62baea3aab691d83ae6d2979a67364741fad7"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/troubleshooting.md",
+          "bytes": 1666,
+          "sha256": "82cf870d91fe898ab9066285abb63c6dcdfbb2b18afb3e5e5812ad92025d9654"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/knowledge-base/value-and-adoption.md",
+          "bytes": 1866,
+          "sha256": "a292c059d8fd6f50136d9f3aed96021dd2534ae94959d66e9d98ed49126296e1"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/pytorch/README.md",
+          "bytes": 1166,
+          "sha256": "bfda9a22c346ed7aa4a639fe6ff007e9d09bd6115f06f2badceb07dd8eb72f49"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/pytorch/slurm_gpu.sh",
+          "bytes": 679,
+          "sha256": "b324c6077f4e69c1b1044edb8377cb616d52d1c160afdbfced79fb444c8d74ca"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/pytorch/smoke_test.py",
+          "bytes": 2161,
+          "sha256": "9173c87d1ca87f5ed3bc9da93677fb663a2dafc312b80239b1fbb776284ca53b"
+        },
+        {
+          "path": "eitech-hpc-slurm/references/pytorch/使用说明.md",
+          "bytes": 3593,
+          "sha256": "feb1e4dd1a16007b5acb6d78da6cbb85d9bc4e0a5a345342914469dd5c1a3746"
+        },
+        {
+          "path": "eitech-hpc-slurm/scripts/inspect_cluster.sh",
+          "bytes": 931,
+          "sha256": "92f3c25ed7a7a088f5f70a5dacde23da5aaea25852bfd9c130653d84c75e4c61"
+        }
+      ]
+    },
+    "eitech-hpc-project-v1.1.0.zip": {
+      "sha256": "07f11adfb0081f968dae8f8675e15f67dce912b7b0526394abda6f2472b5f829",
+      "bytes": 51405,
+      "files": [
+        {
+          "path": "eitech-hpc-ai-guide/.gitignore",
+          "bytes": 129,
+          "sha256": "4a10b1bfbb3be9432ed11b524d72d84a7c6f1828c585cb73dc616be5490afe3f"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/AGENTS.md",
+          "bytes": 1165,
+          "sha256": "847591b2b8ab4ea49bd1ff9160c1f8752aeb9272c2378fba2d57c7991c30012b"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/AI_START_HERE.md",
+          "bytes": 2589,
+          "sha256": "b3fb14dc5fd449f491c4b0f6794a290f17992b1f1ab3cc65aacdc2acfde7277b"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/CHANGELOG.md",
+          "bytes": 1679,
+          "sha256": "edd091b18998b7e68a3d0233cf4cc8bc163ebb17984b248ea6417ec67d9e9145"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/CLAUDE.md",
+          "bytes": 359,
+          "sha256": "1c0ab178cfd7e68ced1aa14d936000c611567984e83b4cd1a0cd12b9816c794c"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/KNOWLEDGE_BASE.md",
+          "bytes": 1250,
+          "sha256": "7a83cfac582c2f5eabfed0b423cc7403be78ed92a81a3243c0ebf4513483ee50"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/README.md",
+          "bytes": 5435,
+          "sha256": "aaec712aa983aee194645cdf36a0dafce38b964854179a538d4ada9905c2ef31"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/SECURITY.md",
+          "bytes": 922,
+          "sha256": "45ee0cce6cdf1842f48fc5a5dc6a591f365e4b51512d6815589f918d63097d29"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/docs/clients.md",
+          "bytes": 3689,
+          "sha256": "2c67086b2fa605bac6a399b62aa10e7a0448ecfe0ae982d1614d5f0c38cb94ad"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/docs/download-and-install.md",
+          "bytes": 2677,
+          "sha256": "6352c1be0b42b7b6466a00181aec4d942d74eabd698242ca8c8630114ce90bd4"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/docs/glossary.md",
+          "bytes": 1089,
+          "sha256": "9dd2dd6b1806bfa660fbcc37c6e5bd39720dbd47e1190e73f311a02479e68745"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/docs/prompts.md",
+          "bytes": 2393,
+          "sha256": "2ece577a37ee234805aaf1bf98843e843bb2ba8fc31623244572abd9f90906e0"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/docs/sources.md",
+          "bytes": 1045,
+          "sha256": "ff7f6397ec2f41313546807eeeb62baea3aab691d83ae6d2979a67364741fad7"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/docs/value-and-adoption.md",
+          "bytes": 1866,
+          "sha256": "a292c059d8fd6f50136d9f3aed96021dd2534ae94959d66e9d98ed49126296e1"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/pytorch/README.md",
+          "bytes": 1166,
+          "sha256": "bfda9a22c346ed7aa4a639fe6ff007e9d09bd6115f06f2badceb07dd8eb72f49"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/pytorch/slurm_gpu.sh",
+          "bytes": 679,
+          "sha256": "b324c6077f4e69c1b1044edb8377cb616d52d1c160afdbfced79fb444c8d74ca"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/pytorch/smoke_test.py",
+          "bytes": 2161,
+          "sha256": "9173c87d1ca87f5ed3bc9da93677fb663a2dafc312b80239b1fbb776284ca53b"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/pytorch/使用说明.md",
+          "bytes": 3593,
+          "sha256": "feb1e4dd1a16007b5acb6d78da6cbb85d9bc4e0a5a345342914469dd5c1a3746"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/records/original-skill-package.json",
+          "bytes": 690,
+          "sha256": "b7666c0a1002071400ffefaaad045d2febad9ec90b7c9db7f1197dcabcc60f87"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/records/release-check.md",
+          "bytes": 1219,
+          "sha256": "df0504a07e8593ce0df4e63dedc2cfcffdef47ca5434326af8ac804f4638d1ec"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/records/release-v1.1.0.md",
+          "bytes": 1881,
+          "sha256": "75f06af91b1bbe7df8d9a83a77ddd5fc58b33f03488ddf6d98ef510a84235a4c"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/records/semantic-review-20261202.json",
+          "bytes": 3271,
+          "sha256": "21c93158d0d8b157f9553a69652789c22961705d759bc377692de7ca8a69c7dc"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/records/semantic-review.json",
+          "bytes": 1776,
+          "sha256": "a4108a7c0cff9d20cbab185ae7bbdcea93985fa8e32dc8ffeaaff3df9e3724c7"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/references/connection.md",
+          "bytes": 2430,
+          "sha256": "7669f771da22c2998b6cb84d416722b436422c8f841eb4754cc9b40ee8800ec0"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/references/environment.md",
+          "bytes": 1400,
+          "sha256": "fcde8687aa4839ec4d35fd08ffd65ce010e8961f8f892e57893a6af16a7c8f83"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/references/file-transfer.md",
+          "bytes": 786,
+          "sha256": "ee09963ba81657f78e7cd2da2bb0354a8d103e83a4d95dc26ce9eba17f0a205e"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/references/scheduling.md",
+          "bytes": 3352,
+          "sha256": "7888cddc2e0c3f821cc701ca28a66bc70f88870d7fa00eb7405ffb13938901f5"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/references/troubleshooting.md",
+          "bytes": 1666,
+          "sha256": "82cf870d91fe898ab9066285abb63c6dcdfbb2b18afb3e5e5812ad92025d9654"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/scripts/build_packages.py",
+          "bytes": 5679,
+          "sha256": "8e5991be24d7000315965b39dd0fb3022c603f008112041e9e64671bb1c3b996"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/scripts/check_repository.py",
+          "bytes": 2467,
+          "sha256": "635cf4231b089fa8a7684cfe92ec5141099011477e2246f8e5e2051b4dd944cc"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/scripts/inspect_cluster.sh",
+          "bytes": 931,
+          "sha256": "92f3c25ed7a7a088f5f70a5dacde23da5aaea25852bfd9c130653d84c75e4c61"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/scripts/review_claims.py",
+          "bytes": 3473,
+          "sha256": "b9ecc337e9d24c2cb0671c653db253e62ec39ac583f48b36aa500c1f6125d4dd"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/skills/eitech-hpc-slurm/SKILL.md",
+          "bytes": 13977,
+          "sha256": "09b514653d69017a70b38ce6f02e52852315172a748a561a282dc42ba4454940"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/skills/eitech-hpc-slurm/assets/single-process.sbatch",
+          "bytes": 585,
+          "sha256": "ff8df31035f99e284b5d5551e81ed3ffe9a03c4c5aa10e51668125f512b86c56"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/skills/eitech-hpc-slurm/scripts/inspect_cluster.sh",
+          "bytes": 931,
+          "sha256": "92f3c25ed7a7a088f5f70a5dacde23da5aaea25852bfd9c130653d84c75e4c61"
+        },
+        {
+          "path": "eitech-hpc-ai-guide/templates/single-process.sbatch",
+          "bytes": 585,
+          "sha256": "ff8df31035f99e284b5d5551e81ed3ffe9a03c4c5aa10e51668125f512b86c56"
+        }
+      ]
+    }
+  }
+}

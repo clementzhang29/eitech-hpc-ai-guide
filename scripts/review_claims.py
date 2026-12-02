@@ -9,11 +9,16 @@ state = {
     'evidence': {
         'scheduler': 'Slurm allocates CPU/GPU and runs batch jobs. No live query in this publication task.',
         'pytorch': '2026-11-26 CPU and GPU smoke tests completed 0:0. Existing environment may change later.',
-        'mpi': 'Historical container launcher used isolated mode and shared-memory communication only.'},
+        'mpi': 'Historical container launcher used isolated mode and shared-memory communication only.',
+        'clients': 'Official Codex docs list .agents/skills. Claude Code docs list .claude/skills. Tencent CodeBuddy IDE docs list .codebuddy/skills. WorkBuddy-specific import has not been confirmed or tested.',
+        'benefit': 'No controlled study of campus compute utilization has been performed. Docs propose resource matching, avoiding failed work and idle services.'},
     'claims': {
         'freshness': 'Historical partitions, accounts and tested environments must be rechecked before use.',
         'completion': 'Slurm COMPLETED does not itself establish scientific validity.',
-        'parallel': 'Increasing node count alone does not enable the historical isolated MPI container to run across nodes.'}}
+        'parallel': 'Increasing node count alone does not enable the historical isolated MPI container to run across nodes.',
+        'workbuddy': 'CodeBuddy IDE paths must not be claimed as universally valid for WorkBuddy. Prefer explicit file reading with an execution-permission caveat.',
+        'learning': 'Reading a skill supplies task instructions, not trained model weights or SSH authorization.',
+        'utilization': 'The project aims to improve useful throughput, but cannot claim a measured percentage increase in campus utilization.'}}
 questions = {name: {'type': 'choice', 'instructions': 'Assess this claim against the evidence: ' + claim,
                    'criteria': {'supported': 'Consistent with the evidence and its limits',
                                 'contradicted': 'Conflicts with evidence', 'unknown': 'Insufficient evidence'}}
@@ -35,7 +40,7 @@ else:
         result.update(status='COMPLETED', review={k: reply[k] for k in ('model', 'answers', 'usage') if k in reply})
     except Exception as exc:
         result.update(status='UNAVAILABLE', error_type=type(exc).__name__, http_status=getattr(exc, 'code', None))
-target = root / 'records/semantic-review.json'
+target = root / 'records/semantic-review-20261202.json'
 target.parent.mkdir(exist_ok=True)
 target.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 print(json.dumps(result, ensure_ascii=False, indent=2))
